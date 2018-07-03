@@ -1,1 +1,1 @@
-![android structure](needRecord/androidPic/ape_fwk_all.png)
+![android structure](https://github.com/wangpengjie/needRecord/blob/master/androidPic/ape_fwk_all.png)
